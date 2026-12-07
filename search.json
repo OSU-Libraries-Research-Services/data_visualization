@@ -11,7 +11,7 @@
     "href": "tableau_and_surveys_lesson_4.html#learning-objectives",
     "title": "Lesson 4. Open Response | Qualitative Data",
     "section": "Learning Objectives",
-    "text": "Learning Objectives\n\nOrganize and transform qualitative data for analysis.\nRepresent sequences, durations and journeys through effective visualizations.\nIncorporate visual and interactive elements to provide context and enhance engagement.\nSummarize open-ended responses using text-based visualizations."
+    "text": "Learning Objectives\n\nOrganize and transform qualitative data for analysis.\nRepresent sequences, durations and journeys through effective visualizations.\nIncorporate visual and interactive elements to provide context and enhance engagement.\nSummarize open-ended responses using text-based visualizations.\n\nThis tutorial supports The Ohio State University Libraries Research Commons Tableau and Surveys workshop series. Building on concepts introduced in the Tableau for Research workshops, it introduces INTERMEDIATE Tableau users to techniques for working with, analyzing, and communicating survey data in Tableau."
   },
   {
     "objectID": "tableau_and_surveys_lesson_3.html",
@@ -135,7 +135,7 @@
     "href": "tableau_and_surveys_lesson_2.html#learning-objectives",
     "title": "Lesson 2. Demographic Data",
     "section": "Learning Objectives",
-    "text": "Learning Objectives\n\nSummarize demographic survey data using engaging visuals;\nIterate to improve visualizations and apply best practices;\nIdentify alternatives for displaying part-to-whole relationships;\n\nThis tutorial supports The Ohio State University Libraries Research Commons Tableau and Surveys workshop series. Building on concepts introduced in the Tableau for Research workshops, it introduces INTERMEDIATE Tableau users to techniques for working with, analyzing, and communicating survey data in Tableau."
+    "text": "Learning Objectives\n\nSummarize demographic survey data using engaging visuals.\nIterate to improve visualizations and apply best practices.\nIdentify alternatives for displaying part-to-whole relationships.\n\nThis tutorial supports The Ohio State University Libraries Research Commons Tableau and Surveys workshop series. Building on concepts introduced in the Tableau for Research workshops, it introduces INTERMEDIATE Tableau users to techniques for working with, analyzing, and communicating survey data in Tableau."
   },
   {
     "objectID": "r_language.html",
@@ -2183,30 +2183,6 @@
     "title": "TABLEAU AND SURVEYS",
     "section": "",
     "text": "👷🚧 This page is under construction 🚧👷\nWelcome to Tableau and Surveys! This tutorial supports The Ohio State University Libraries Research Commons Tableau and Surveys workshop series. Building on concepts introduced in the Tableau for Research workshops, it introduces INTERMEDIATE Tableau users to techniques for working with, analyzing, and communicating survey data in Tableau.",
-    "crumbs": [
-      "Tableau Tutorials",
-      "TABLEAU AND SURVEYS",
-      "Introduction"
-    ]
-  },
-  {
-    "objectID": "tableau_and_surveys.html#learning-objectives",
-    "href": "tableau_and_surveys.html#learning-objectives",
-    "title": "TABLEAU AND SURVEYS",
-    "section": "Learning Objectives",
-    "text": "Learning Objectives\n\nPrepare and organize survey data for efficient analysis and visualization in Tableau.\nCreate visualizations that effectively summarize respondent characteristics, opinions, behaviors, and experiences.\nSelect appropriate chart types for communicating results from different survey question formats, including categorical, ordinal, Likert-scale, multiple-response, and open-response questions.\nDevelop interactive dashboards and advanced visualizations that support exploration and interpretation of survey results.\nDesign publication ready visualizations and dashboards that effectively communicate survey findings to academic, professional, and public audiences.",
-    "crumbs": [
-      "Tableau Tutorials",
-      "TABLEAU AND SURVEYS",
-      "Introduction"
-    ]
-  },
-  {
-    "objectID": "tableau_and_surveys.html#what-to-expect",
-    "href": "tableau_and_surveys.html#what-to-expect",
-    "title": "TABLEAU AND SURVEYS",
-    "section": "What to expect",
-    "text": "What to expect\nEach lesson combines guided instruction, hands-on examples, and opportunities to practice new skills using survey data. Supplementary readings and resources support continued skill development, introduce data visualization best practices, and showcase examples that can inform and inspire future visualization projects.\nAvailable through The Ohio State University Libraries, these resources are accessible to faculty, students, and staff, and include:\n\n\n\n\nBETTER DATA VISUALIZATIONS\n\n\n\n\nBetter Data Visualizations: A Guide for Scholars, Researchers, and Wonks\n\n\n\n\nby Jonathan Schwabish\n\n\nNew York : Columbia University Press, 2021.\n\n\n\n\n\n\n\nEFFECTIVE DATA VISUALIZATION\n\n\n\n\nEffective Data Visualization: The Right Chart for the Right Data\n\n\n\n\nby Stephanie Evergreen\n\n\nThousand Oaks, California: SAGE Publications, 2020\n\n\n\n\n\n\n\nVISUALIZING WITH TEXT\n\n\n\n\nVisualizing with Text\n\n\n\n\nby Richard Brath\n\n\nBoca Raton, FL: CRC Press, 2021,\n\n\n\n\n\n\n\nBOOK OF TREES\n\n\n\n\nThe Book of Trees: Visualizing Branches of Knowledge\n\n\n\n\nby Manuel Lima\n\n\nNew York, New York: Princeton Architectural Press, 2014.",
     "crumbs": [
       "Tableau Tutorials",
       "TABLEAU AND SURVEYS",
